@@ -3,6 +3,17 @@ export interface LoginRequest {
   password: string;
 }
 
+export interface RegisterRequest {
+  firstName: string;
+  lastName: string;
+  email: string;
+  password: string;
+}
+
+export interface VerifyEmailRequest {
+  token: string;
+}
+
 export interface AuthResponse {
   accessToken: string;
   refreshToken: string;
